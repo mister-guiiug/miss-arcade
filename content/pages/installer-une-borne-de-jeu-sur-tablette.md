@@ -1,5 +1,5 @@
 ---
-title: Installer une borne de jeu sur tablette pour un salon ou un magasin
+title: Installer une borne de jeu sur tablette (salon, magasin)
 description: Installer une borne de jeu sur tablette : appairer l'appareil, plein écran et écran allumé, menu protégé par un code, accès guidé, et jeu qui continue sans réseau.
 date: 2026-11-07
 answer: Pour installer une borne de jeu sur tablette, appairez l'appareil depuis l'administration avec un lien à usage unique, ouvrez-le une première fois avec une connexion, démarrez la borne en plein écran, laissez la tablette branchée puisque l'écran reste allumé, protégez le menu par un code de 4 à 8 chiffres, puis bloquez la tablette sur le navigateur avec l'Accès guidé de l'iPad ou l'épinglage d'écran d'Android.

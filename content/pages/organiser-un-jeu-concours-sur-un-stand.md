@@ -1,6 +1,6 @@
 ---
-title: Organiser un jeu concours sur un stand : lots, chances et contacts
-description: Organiser un jeu concours sur un stand de salon ou en boutique : choisir le jeu, régler les lots et leurs chances, remettre les gains, recueillir des contacts avec accord.
+title: Jeu concours sur un stand : lots, chances et contacts
+description: Organiser un jeu concours sur un stand ou en boutique : choisir le jeu, régler lots et chances, remettre les gains, recueillir des contacts avec accord.
 date: 2026-11-07
 answer: Pour organiser un jeu concours sur un stand, choisissez un jeu rapide comme une roue ou un bandit manchot, donnez à chaque lot un poids et un stock adaptés à la fréquentation attendue, gardez une case perdante sans limite pour que le jeu ne s'arrête jamais, remettez chaque gain contre un code, et ne recueillez de coordonnées qu'avec une case d'accord jamais cochée d'avance.
 ---
