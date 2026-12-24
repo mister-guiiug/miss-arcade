@@ -12,7 +12,7 @@ Pour démarrer, jouez la démonstration de l'accueil, ou ouvrez la borne de dém
 
 ## Vos données
 
-Un joueur ne laisse ses coordonnées que s'il coche la case d'accord, jamais cochée d'avance. Il lit sous cette case qui les conserve, combien de temps, et où exercer ses droits ; le texte accepté et l'heure de l'accord sont gardés avec le contact. Chaque client choisit sa durée de conservation, de 30 jours à 5 ans, et les contacts plus anciens sont effacés chaque nuit. Sur la version publiée, ils sont rangés dans la base Supabase de l'application, avec des droits par client : un administrateur ne voit que les siens. Hors ligne, une borne garde les coordonnées sur l'appareil le temps de les envoyer. La version publiée ne mesure pas l'audience et n'envoie pas de rapports d'erreur.
+Un joueur ne laisse ses coordonnées que s'il coche la case d'accord, jamais cochée d'avance. Il lit sous cette case qui les conserve, combien de temps, et où exercer ses droits ; le texte accepté et l'heure de l'accord sont gardés avec le contact. Chaque client choisit sa durée de conservation, de 30 jours à 5 ans, et les contacts plus anciens sont effacés chaque nuit. Sur la version publiée, ils sont rangés dans la base Supabase de l'application, avec des droits par client : un administrateur ne voit que les siens. Hors ligne, une borne garde les coordonnées sur l'appareil le temps de les envoyer. PostHog, dans son nuage européen, ne mesure l'audience qu'après accord dans un bandeau, et cet accord se retire dans les réglages. La version publiée n'envoie pas de rapports d'erreur.
 
 ## Prix
 
